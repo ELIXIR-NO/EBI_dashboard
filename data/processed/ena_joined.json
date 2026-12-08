@@ -1,5 +1,5 @@
 {
-  "join_date": "2026-11-30",
+  "join_date": "2026-12-07",
   "study_count": 1174,
   "entries": [
     {
@@ -852,7 +852,7 @@
       "description": "NIPH - Neisseria meningitidis norwegian isolates",
       "center_name": "ELIXIR Norway;NIPH",
       "study_broker": "ELIXIR-Norway",
-      "first_public_date": "20261111",
+      "first_public_date": "20261204",
       "n_experiments": 6,
       "source": "ENA",
       "domain": "sra-study",
@@ -872,7 +872,7 @@
       "description": "NIPH – Streptococcus pyogenes norwegian isolates",
       "center_name": "ELIXIR Norway;NIPH",
       "study_broker": "ELIXIR-Norway",
-      "first_public_date": "20261111",
+      "first_public_date": "20261204",
       "n_experiments": 0,
       "source": "ENA",
       "domain": "sra-study",
@@ -3050,8 +3050,8 @@
       "description": "Public Health England - Salmonella",
       "center_name": "Public Health England",
       "study_broker": "",
-      "first_public_date": "20261116",
-      "n_experiments": 6,
+      "first_public_date": "20261201",
+      "n_experiments": 5,
       "source": "ENA",
       "domain": "sra-study",
       "sample_countries": [
@@ -14032,8 +14032,8 @@
     },
     {
       "accession": "SRP377714",
-      "title": "Phodopus sungorus isolate:Psun_Stras_1 Genome sequencing and assembly",
-      "description": "Phodopus sungorus isolate:Psun_Stras_1 Genome sequencing and assembly",
+      "title": "Cricetiscus sungorus isolate:Psun_Stras_1 Genome sequencing and assembly",
+      "description": "Cricetiscus sungorus isolate:Psun_Stras_1 Genome sequencing and assembly",
       "center_name": "UiT: The Arctic University of Norway",
       "study_broker": "",
       "first_public_date": "20231201",
@@ -14050,8 +14050,8 @@
     },
     {
       "accession": "SRP377898",
-      "title": "ctDNA of breast cancer from plasma and urine",
-      "description": "ctDNA of breast cancer from plasma and urine",
+      "title": "ctDNA of breast cancer reverse from urine",
+      "description": "ctDNA of breast cancer reverse from urine",
       "center_name": "Leipzig University",
       "study_broker": "",
       "first_public_date": "20220930",
@@ -17123,26 +17123,6 @@
       ]
     },
     {
-      "accession": "SRP509853",
-      "title": "Spotted wolffish seasonal profiling",
-      "description": "Spotted wolffish seasonal profiling",
-      "center_name": "Nord University",
-      "study_broker": "",
-      "first_public_date": "20261123",
-      "n_experiments": 25,
-      "source": "ENA",
-      "domain": "sra-study",
-      "sample_countries": [
-        "Norway"
-      ],
-      "sample_centers": [
-        "Nord University"
-      ],
-      "sample_brokers": [
-        "NCBI"
-      ]
-    },
-    {
       "accession": "SRP510416",
       "title": "Comparative genomics of quinolone-resistant Escherichia coli from broilers and humans in Norway",
       "description": "Comparative genomics of quinolone-resistant Escherichia coli from broilers and humans in Norway",
@@ -17619,8 +17599,8 @@
     },
     {
       "accession": "SRP530429",
-      "title": "GEO accession GSE276310 is currently private and is scheduled to be released on Mar 31, 2026.",
-      "description": "GEO accession GSE276310 is currently private and is scheduled to be released on Mar 31, 2026.",
+      "title": "Transcriptomics and phosphoproteomics time-series of kinase inhibitor synergistic combinations",
+      "description": "Transcriptomics and phosphoproteomics time-series of kinase inhibitor synergistic combinations",
       "center_name": "Department of Clinical and Molecular Medicine, Norwegian University of Science and Technology - NTNU",
       "study_broker": "",
       "first_public_date": "20261115",
@@ -18180,8 +18160,8 @@
     },
     {
       "accession": "SRP568685",
-      "title": "GEO accession GSE291371 is currently private and is scheduled to be released on May 01, 2026.",
-      "description": "GEO accession GSE291371 is currently private and is scheduled to be released on May 01, 2026.",
+      "title": "Functional Impact of Nth-like DNA glycosylase on Mitochondrial Dynamics",
+      "description": "Functional Impact of Nth-like DNA glycosylase on Mitochondrial Dynamics",
       "center_name": "Institute of Clinical Medicine, University of Oslo",
       "study_broker": "",
       "first_public_date": "20260920",
@@ -18254,8 +18234,8 @@
     },
     {
       "accession": "SRP569904",
-      "title": "GEO accession GSE291770 is currently private and is scheduled to be released on Mar 17, 2026.",
-      "description": "GEO accession GSE291770 is currently private and is scheduled to be released on Mar 17, 2026.",
+      "title": "Weak influence of light and time of day on transcriptional response to SAV3 infection in Atlantic salmon (Salmo salar) smolts",
+      "description": "Weak influence of light and time of day on transcriptional response to SAV3 infection in Atlantic salmon (Salmo salar) smolts",
       "center_name": "West, Arctic Chronobiology and Physiology, Universitetet i Tromsø",
       "study_broker": "",
       "first_public_date": "20260402",
@@ -18334,8 +18314,8 @@
     },
     {
       "accession": "SRP572923",
-      "title": "GEO accession GSE292835 is currently private and is scheduled to be released on Jun 30, 2026.",
-      "description": "GEO accession GSE292835 is currently private and is scheduled to be released on Jun 30, 2026.",
+      "title": "Virus-inclusive single-nucleus RNA sequencing reveals two distinct endothelial response patterns in infectious salmon anaemia.",
+      "description": "Virus-inclusive single-nucleus RNA sequencing reveals two distinct endothelial response patterns in infectious salmon anaemia.",
       "center_name": "Veterinærinstituttet",
       "study_broker": "",
       "first_public_date": "20260601",
@@ -18597,8 +18577,8 @@
     },
     {
       "accession": "SRP592084",
-      "title": "GEO accession GSE299622 is currently private and is scheduled to be released on Dec 01, 2026.",
-      "description": "GEO accession GSE299622 is currently private and is scheduled to be released on Dec 01, 2026.",
+      "title": "Transcriptome regulation in iPSC and astrocyte derived from CLN3 deficient patient",
+      "description": "Transcriptome regulation in iPSC and astrocyte derived from CLN3 deficient patient",
       "center_name": "Department of Microbiology, Rikshospitalet, Oslo University Hospital",
       "study_broker": "",
       "first_public_date": "20260911",
@@ -18655,8 +18635,8 @@
     },
     {
       "accession": "SRP596213",
-      "title": "GEO accession GSE301263 is currently private and is scheduled to be released on Jun 30, 2026.",
-      "description": "GEO accession GSE301263 is currently private and is scheduled to be released on Jun 30, 2026.",
+      "title": "scRNAseq - Beige and white subcutaneous adipocytes arise from a common progenitor population in humans",
+      "description": "scRNAseq - Beige and white subcutaneous adipocytes arise from a common progenitor population in humans",
       "center_name": "Institute of Basic Medical Sciences, University of Oslo",
       "study_broker": "",
       "first_public_date": "20261019",
@@ -18997,8 +18977,8 @@
     },
     {
       "accession": "SRP616988",
-      "title": "GEO accession GSE307205 is currently private and is scheduled to be released on Jul 31, 2026.",
-      "description": "GEO accession GSE307205 is currently private and is scheduled to be released on Jul 31, 2026.",
+      "title": "Differential transcriptomic response of Atlantic salmon to fermented sunflower meal under commercial seawater farming conditions",
+      "description": "Differential transcriptomic response of Atlantic salmon to fermented sunflower meal under commercial seawater farming conditions",
       "center_name": "Norwegian University of Life Sciences",
       "study_broker": "",
       "first_public_date": "20260424",
@@ -19612,8 +19592,8 @@
     },
     {
       "accession": "SRP649781",
-      "title": "GEO accession GSE311839 is currently private and is scheduled to be released on Jan 30, 2029.",
-      "description": "GEO accession GSE311839 is currently private and is scheduled to be released on Jan 30, 2029.",
+      "title": "Effect of HNF1A-MODY in glucagon expressing cells in the duodenal intestine [Bulk RNA-seq]",
+      "description": "Effect of HNF1A-MODY in glucagon expressing cells in the duodenal intestine [Bulk RNA-seq]",
       "center_name": "Cell-fate lab, Clinical Science, University of Bergen",
       "study_broker": "",
       "first_public_date": "20260621",
@@ -19874,8 +19854,8 @@
     },
     {
       "accession": "SRP683414",
-      "title": "GEO accession GSE324773 is currently private and is scheduled to be released on May 12, 2027.",
-      "description": "GEO accession GSE324773 is currently private and is scheduled to be released on May 12, 2027.",
+      "title": "Conserved photoperiodic communication between the pars tuberalis and mediobasal hypothalamus across mammals and birds: a genome enabled ligand-receptor pairing analysis",
+      "description": "Conserved photoperiodic communication between the pars tuberalis and mediobasal hypothalamus across mammals and birds: a genome enabled ligand-receptor pairing analysis",
       "center_name": "UiT The Arctic University of Norway",
       "study_broker": "",
       "first_public_date": "20260921",
@@ -19916,8 +19896,8 @@
     },
     {
       "accession": "SRP685166",
-      "title": "GEO accession GSE325402 is currently private and is scheduled to be released on Apr 15, 2026.",
-      "description": "GEO accession GSE325402 is currently private and is scheduled to be released on Apr 15, 2026.",
+      "title": "EGF-induced EMT in MDA-MB-468 breast cancer cell line",
+      "description": "EGF-induced EMT in MDA-MB-468 breast cancer cell line",
       "center_name": "Norwegian University of Science and Technology",
       "study_broker": "",
       "first_public_date": "20260419",
@@ -19977,8 +19957,8 @@
     },
     {
       "accession": "SRP691806",
-      "title": "Alternative transcripts of ANK3 in human brain",
-      "description": "Alternative transcripts of ANK3 in human brain",
+      "title": "Alternative transcripts of ANK3 in human and mouse brain",
+      "description": "Alternative transcripts of ANK3 in human and mouse brain",
       "center_name": "Oslo University Hospital",
       "study_broker": "",
       "first_public_date": "20260416",
@@ -20009,8 +19989,8 @@
     },
     {
       "accession": "SRP707143",
-      "title": "GEO accession GSE334500 is currently private and is scheduled to be released on Jun 09, 2026.",
-      "description": "GEO accession GSE334500 is currently private and is scheduled to be released on Jun 09, 2026.",
+      "title": "Psychotropic-drug and neurotransmitter perturbation RNA-seq of human iPSC-derived cardiac and retinal organoids (ToxiPred)",
+      "description": "Psychotropic-drug and neurotransmitter perturbation RNA-seq of human iPSC-derived cardiac and retinal organoids (ToxiPred)",
       "center_name": "NTNU",
       "study_broker": "",
       "first_public_date": "20260610",
@@ -20049,8 +20029,8 @@
     },
     {
       "accession": "SRP711310",
-      "title": "GEO accession GSE335995 is currently private and is scheduled to be released on Dec 24, 2026.",
-      "description": "GEO accession GSE335995 is currently private and is scheduled to be released on Dec 24, 2026.",
+      "title": "Myocardial transcriptome of left ventricular tissue from a murine arthritis model (RA+ vs RA-)",
+      "description": "Myocardial transcriptome of left ventricular tissue from a murine arthritis model (RA+ vs RA-)",
       "center_name": "Institute of Clinical Medicine, Faculty of Medicine, University of Oslo",
       "study_broker": "",
       "first_public_date": "20261005",
@@ -20089,8 +20069,8 @@
     },
     {
       "accession": "SRP711970",
-      "title": "GEO accession GSE336305 is currently private and is scheduled to be released on Jun 20, 2027.",
-      "description": "GEO accession GSE336305 is currently private and is scheduled to be released on Jun 20, 2027.",
+      "title": "Genome-wide CRISPR screening on cytotoxic T lymphocytes mediated cell killing independent of Casp3, Mlkl, and Bid",
+      "description": "Genome-wide CRISPR screening on cytotoxic T lymphocytes mediated cell killing independent of Casp3, Mlkl, and Bid",
       "center_name": "Akershus University Hospital",
       "study_broker": "",
       "first_public_date": "20260628",
@@ -20109,8 +20089,8 @@
     },
     {
       "accession": "SRP712322",
-      "title": "GEO accession GSE336303 is currently private and is scheduled to be released on Jun 20, 2027.",
-      "description": "GEO accession GSE336303 is currently private and is scheduled to be released on Jun 20, 2027.",
+      "title": "Genome-wide CRISPR screening on cytotoxic T lymphocytes mediated cell killing independent of Casp3",
+      "description": "Genome-wide CRISPR screening on cytotoxic T lymphocytes mediated cell killing independent of Casp3",
       "center_name": "Akershus University Hospital",
       "study_broker": "",
       "first_public_date": "20260628",
@@ -20143,8 +20123,8 @@
     },
     {
       "accession": "SRP716681",
-      "title": "GEO accession GSE338129 is currently private and is scheduled to be released on Jul 14, 2026.",
-      "description": "GEO accession GSE338129 is currently private and is scheduled to be released on Jul 14, 2026.",
+      "title": "HP1a depletion and TGFß activation exert antagonistic effects on 3D genome organization.",
+      "description": "HP1a depletion and TGFß activation exert antagonistic effects on 3D genome organization.",
       "center_name": "University of Oslo",
       "study_broker": "",
       "first_public_date": "20260716",
@@ -20163,8 +20143,8 @@
     },
     {
       "accession": "SRP717676",
-      "title": "GEO accession GSE338495 is currently private and is scheduled to be released on Jul 31, 2026.",
-      "description": "GEO accession GSE338495 is currently private and is scheduled to be released on Jul 31, 2026.",
+      "title": "Transcriptomic dissection of an appendicularian larva at single cell resolution [scRNA-seq]",
+      "description": "Transcriptomic dissection of an appendicularian larva at single cell resolution [scRNA-seq]",
       "center_name": "University of Bergen",
       "study_broker": "",
       "first_public_date": "20260802",
@@ -20183,8 +20163,8 @@
     },
     {
       "accession": "SRP721485",
-      "title": "GEO accession GSE341409 is currently private and is scheduled to be released on Aug 10, 2026.",
-      "description": "GEO accession GSE341409 is currently private and is scheduled to be released on Aug 10, 2026.",
+      "title": "RNAseq analysis of H69 cholangiocyte cell line stimulated with imidazole propionate",
+      "description": "RNAseq analysis of H69 cholangiocyte cell line stimulated with imidazole propionate",
       "center_name": "Oslo University Hospital",
       "study_broker": "",
       "first_public_date": "20260814",
@@ -20304,6 +20284,20 @@
       "center_name": "NTNU",
       "study_broker": "",
       "first_public_date": "20261019",
+      "n_experiments": 0,
+      "source": "ENA",
+      "domain": "sra-study",
+      "sample_countries": [],
+      "sample_centers": [],
+      "sample_brokers": []
+    },
+    {
+      "accession": "SRP759566",
+      "title": "Arctic lake sediment metagenome from Bird Lake, Ny-Alesund, Svalbard",
+      "description": "Arctic lake sediment metagenome from Bird Lake, Ny-Alesund, Svalbard",
+      "center_name": "wuhan university College of life sciences",
+      "study_broker": "",
+      "first_public_date": "20261130",
       "n_experiments": 0,
       "source": "ENA",
       "domain": "sra-study",
