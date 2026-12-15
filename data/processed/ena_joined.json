@@ -1,6 +1,6 @@
 {
-  "join_date": "2026-12-07",
-  "study_count": 1174,
+  "join_date": "2026-12-15",
+  "study_count": 1175,
   "entries": [
     {
       "accession": "DRP011628",
@@ -957,7 +957,7 @@
       "center_name": "Genoscope;GSC",
       "study_broker": "",
       "first_public_date": "20210817",
-      "n_experiments": 447,
+      "n_experiments": 444,
       "source": "ENA",
       "domain": "sra-study",
       "sample_countries": [
@@ -11906,7 +11906,7 @@
       "center_name": "University of Oslo",
       "study_broker": "",
       "first_public_date": "20220401",
-      "n_experiments": 151,
+      "n_experiments": 112,
       "source": "ENA",
       "domain": "sra-study",
       "sample_countries": [
@@ -13700,7 +13700,7 @@
       "center_name": "University of Oslo",
       "study_broker": "",
       "first_public_date": "20220409",
-      "n_experiments": 48,
+      "n_experiments": 42,
       "source": "ENA",
       "domain": "sra-study",
       "sample_countries": [
@@ -20290,6 +20290,29 @@
       "sample_countries": [],
       "sample_centers": [],
       "sample_brokers": []
+    },
+    {
+      "accession": "SRP755704",
+      "title": "Pan-Arctic population genomics reveals connectivity and regional structuring in the widespread gelatinous snailfish (Liparis fabricii)",
+      "description": "Pan-Arctic population genomics reveals connectivity and regional structuring in the widespread gelatinous snailfish (Liparis fabricii)",
+      "center_name": "UiT The Arctic University of Norway",
+      "study_broker": "",
+      "first_public_date": "20261208",
+      "n_experiments": 131,
+      "source": "ENA",
+      "domain": "sra-study",
+      "sample_countries": [
+        "Canada",
+        "Greenland",
+        "Svalbard",
+        "USA"
+      ],
+      "sample_centers": [
+        "UiT The Arctic University of Norway"
+      ],
+      "sample_brokers": [
+        "NCBI"
+      ]
     },
     {
       "accession": "SRP759566",
